@@ -7,6 +7,9 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arnav-bhat-ai/)
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Arnav-Bhat)
+<a href="https://arnav-bhat.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Intelligence%20in%20Motion-22D3EE?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+</a>
 
 </div>
 
